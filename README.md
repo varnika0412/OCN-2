@@ -58,21 +58,19 @@ Key points:
 ---
 
 ## TABULATION LED Characteristics (850 nm)
-
-<img width="1600" height="1537" alt="image" src="https://github.com/user-attachments/assets/51c6c5d9-f192-4ae1-9ef7-e515aad3e7a6" />
+<img width="1600" height="1527" alt="image" src="https://github.com/user-attachments/assets/adb0bc86-e145-40d4-a53e-1ccaf322b7c1" />
 
 
 <img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
 
 ## TABULATION LASER Characteristics (1310 nm)
 
-<img width="1600" height="1236" alt="image" src="https://github.com/user-attachments/assets/45cbccae-d6c4-4647-ae75-11d7cea7cdd9" />
+<img width="1599" height="1598" alt="image" src="https://github.com/user-attachments/assets/8d149e57-8a8e-4942-a34f-bb5ad69d048e" />
 
----
 
 ## MODEL GRAPH
+<img width="992" height="1280" alt="image" src="https://github.com/user-attachments/assets/350924a8-5b1d-49e3-89fd-4eaabc1ea6b6" />
 
-<img width="1344" height="1080" alt="image" src="https://github.com/user-attachments/assets/34954bbe-0c36-4312-9393-6e2d862acc6d" />
 
 ---
 
